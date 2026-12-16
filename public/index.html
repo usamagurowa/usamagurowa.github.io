@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Personal developer portfolio featuring About Me, Skills, Projects, Social Handles, and GitHub Login."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle background ambient glow -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" id="brand-mark">UH</span>
+        <span class="brand-name" id="brand-name">Usama Hassan</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#socials">Socials</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle light and dark theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- GitHub Login Button (shown when signed out) -->
+        <button class="btn-github" id="github-login-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.3 9.4 7.87 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </svg>
+          <span>GitHub Login</span>
+        </button>
+
+        <!-- Authenticated GitHub User Menu (shown when signed in) -->
+        <div class="user-menu hidden" id="github-user-menu">
+          <button class="user-pill" id="user-pill-btn" type="button" aria-expanded="false">
+            <img id="user-avatar" src="" alt="GitHub Avatar" />
+            <span id="user-handle">@user</span>
+            <svg class="chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/>
+            </svg>
+          </button>
+          <div class="user-dropdown hidden" id="user-dropdown">
+            <div class="user-dropdown-header">
+              <strong id="dropdown-name">Signed In</strong>
+              <span id="dropdown-meta">GitHub Connected</span>
+            </div>
+            <a href="#" target="_blank" rel="noopener noreferrer" id="dropdown-profile-link">
+              View GitHub Profile
+            </a>
+            <button type="button" id="dropdown-repos-btn">View My GitHub Repos</button>
+            <button type="button" class="danger" id="github-logout-btn">Sign Out</button>
+          </div>
+        </div>
+
+        <button
+          class="icon-btn mobile-toggle"
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION (WITH SINGLE PICTURE) ================= -->
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <div class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="hero-availability">Open to opportunities</span>
+        </div>
+
+        <h1>
+          <span class="accent-text" id="hero-name">Usama Hassan</span>
+        </h1>
+        <p class="hero-tagline" id="hero-tagline">Hi, I'm Usama Hassan. I build modern web apps.</p>
+        <p class="hero-role" id="hero-role">Computer Science Student &middot; Full-Stack Web Dev (React &amp; Node/Flask)</p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View My Projects</a>
+          <a href="#socials" class="btn-secondary">Connect With Me</a>
+        </div>
+
+        <div class="hero-socials" id="hero-socials" aria-label="Quick social links"></div>
+      </div>
+
+      <!-- YOUR SINGLE PORTRAIT PICTURE -->
+      <div class="hero-portrait-wrap reveal">
+        <div class="portrait-frame">
+          <img
+            id="profile-picture"
+            src="./assets/profile.jpg"
+            alt="Developer portrait"
+            width="420"
+            height="420"
+          />
+          <div class="portrait-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span id="hero-location">Jalingo, Nigeria</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section class="section container" id="about">
+      <div class="section-header reveal">
+        <span class="section-kicker">01 / About Me</span>
+        <h2 id="about-heading">Crafting reliable software from idea to production.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-story card reveal" id="about-paragraphs"></div>
+
+        <div class="about-side reveal">
+          <div class="stats-row" id="about-highlights"></div>
+          <div class="details-card card">
+            <h3>Quick Profile</h3>
+            <dl class="details-list" id="about-details"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY SKILLS SECTION ================= -->
+    <section class="section container" id="skills">
+      <div class="section-header reveal">
+        <span class="section-kicker">02 / My Skills</span>
+        <h2>Technologies &amp; tools I work with.</h2>
+      </div>
+
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- ================= PROJECTS BUILT SO FAR ================= -->
+    <section class="section container" id="projects">
+      <div class="section-header projects-header reveal">
+        <div>
+          <span class="section-kicker">03 / Projects Built So Far</span>
+          <h2>Selected work &amp; things I've shipped.</h2>
+        </div>
+        <div class="filter-tabs" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+      </div>
+
+      <!-- Optional GitHub Sync Notice when logged in -->
+      <div class="github-banner hidden" id="github-session-banner">
+        <div class="github-banner-text">
+          <img id="banner-avatar" src="" alt="" />
+          <div>
+            <strong id="banner-title">Signed in with GitHub</strong>
+            <span id="banner-subtitle">Switch to the "GitHub Repos" tab to browse live repositories.</span>
+          </div>
+        </div>
+        <button type="button" class="btn-secondary btn-sm" id="banner-sync-btn">Show GitHub Repos</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- ================= SOCIAL HANDLES SECTION ================= -->
+    <section class="section container" id="socials">
+      <div class="section-header reveal">
+        <span class="section-kicker">04 / Social Handles</span>
+        <h2>Let's connect &amp; build something great.</h2>
+      </div>
+
+      <div class="socials-layout">
+        <div class="socials-grid" id="socials-grid"></div>
+
+        <div class="contact-cta card reveal">
+          <h3>Prefer email?</h3>
+          <p>Reach out directly for collaborations, freelance work, or just to say hello.</p>
+          <div class="email-copy-row">
+            <code id="contact-email">usamahassangurowa@gmail.com</code>
+            <button type="button" class="btn-primary btn-sm" id="copy-email-btn">Copy Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-marquee">
+        <p class="footer-marquee-text">&copy; <span id="footer-year"></span> <span id="footer-name">Usama Hassan</span>. Built for easy customization.</p>
+      </div>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- ================= GITHUB LOGIN MODAL ================= -->
+  <div class="modal-backdrop hidden" id="github-modal" role="dialog" aria-modal="true" aria-labelledby="github-modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" type="button" aria-label="Close modal">&times;</button>
+
+      <div class="modal-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.3 9.4 7.87 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+        </svg>
+      </div>
+
+      <h3 id="github-modal-title">Sign in with GitHub</h3>
+      <p class="modal-subtitle" id="modal-oauth-note">
+        Connect your GitHub account to personalize your session and load your live public repositories.
+      </p>
+
+      <!-- Real OAuth Button (enabled when server has GITHUB_CLIENT_ID configured) -->
+      <a href="/auth/github" class="btn-github btn-full hidden" id="real-oauth-link">
+        Continue with GitHub OAuth
+      </a>
+
+      <!-- Instant Preview / Username Connect Form -->
+      <form id="github-connect-form" class="modal-form">
+        <label for="github-username-input">GitHub Username</label>
+        <div class="input-row">
+          <span class="input-prefix">@</span>
+          <input
+            type="text"
+            id="github-username-input"
+            placeholder="e.g. usamagurowa"
+            autocomplete="username"
+            required
+          />
+        </div>
+        <p class="form-error hidden" id="github-form-error"></p>
+        <button type="submit" class="btn-primary btn-full" id="github-connect-submit">
+          Continue with GitHub Username
+        </button>
+      </form>
+
+      <div class="modal-divider"><span>or</span></div>
+
+      <button type="button" class="btn-secondary btn-full" id="github-demo-btn">
+        Quick Preview (Demo GitHub Account)
+      </button>
+
+      <p class="modal-hint">
+        Want full OAuth 2.0 redirect login? Add <code>GITHUB_CLIENT_ID</code> and
+        <code>GITHUB_CLIENT_SECRET</code> in <code>.env</code> and run <code>npm start</code>.
+      </p>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 1. Your editable data file -->
+  <script src="./portfolio-data.js"></script>
+  <!-- 2. Portfolio logic + GitHub Login -->
+  <script src="./app.js"></script>
+</body>
+</html>

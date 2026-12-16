@@ -1,0 +1,12 @@
+{
+  "name": "developer-portfolio",
+  "version": "1.0.0",
+  "description": "Editable personal developer portfolio with About Me, Skills, Projects, Single Portrait, Social Handles, and GitHub Login.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
