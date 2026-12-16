@@ -14,6 +14,8 @@ Then open **http://localhost:3000** in your browser.
 
 > You can also open `public/index.html` directly in your browser if you want a quick static preview.
 
+The repository root redirects to `public/` so the portfolio opens at the GitHub Pages site URL. GitHub Pages supports the static preview; full GitHub OAuth requires running the Node.js server.
+
 ## How to Customize It With Your Details
 
 1. **Edit your content in one file**: Open [`public/portfolio-data.js`](./public/portfolio-data.js) and update:
