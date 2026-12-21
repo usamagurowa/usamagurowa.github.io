@@ -22,6 +22,7 @@ window.PORTFOLIO_DATA = {
     picture: "./assets/profile.jpg",
     pictureAlt: "Portrait of Usama Hassan",
     email: "usamahassangurowa@gmail.com",  // <-- Your email address
+    githubUrl: "https://github.com/usamagurowa",
     resumeUrl: "#projects",               // <-- Link to your PDF resume (e.g. "./assets/resume.pdf")
   },
 
@@ -39,6 +40,7 @@ window.PORTFOLIO_DATA = {
     ],
     details: [
       { label: "Location", value: "Jalingo, Nigeria" },
+      { label: "GitHub", value: "@usamagurowa" },
       { label: "Current Stack", value: "React.js, Node.js, Python Flask, SQL" },
       { label: "Status", value: "Open to Internships, Freelance & Full-Time" },
     ],
@@ -90,7 +92,7 @@ window.PORTFOLIO_DATA = {
         "A real-time task and sprint board with drag-and-drop columns, GitHub issue syncing, role permissions, and instant keyboard shortcuts.",
       tech: ["React", "Node.js", "PostgreSQL", "WebSockets"],
       liveUrl: "https://example.com/pulsetask",
-      repoUrl: "https://github.com/yourusername/pulsetask",
+      repoUrl: "https://github.com/usamagurowa",
     },
     {
       title: "FinTrack — Personal Expense Dashboard",
@@ -101,7 +103,7 @@ window.PORTFOLIO_DATA = {
         "Clean budgeting and analytics web app with interactive charts, monthly savings goals, CSV export, and dark/light theme support.",
       tech: ["JavaScript", "Chart.js", "CSS Grid", "LocalStorage"],
       liveUrl: "https://example.com/fintrack",
-      repoUrl: "https://github.com/yourusername/fintrack",
+      repoUrl: "https://github.com/usamagurowa",
     },
     {
       title: "DevSnap — Code Snippet Organizer",
@@ -112,7 +114,7 @@ window.PORTFOLIO_DATA = {
         "Searchable personal library for saving, tagging, and sharing syntax-highlighted code snippets with GitHub OAuth sign-in.",
       tech: ["HTML/CSS", "Node.js", "GitHub OAuth", "SQLite"],
       liveUrl: "https://example.com/devsnap",
-      repoUrl: "https://github.com/yourusername/devsnap",
+      repoUrl: "https://github.com/usamagurowa",
     },
     {
       title: "Ember & Bean — Cafe Ordering Experience",
@@ -123,7 +125,7 @@ window.PORTFOLIO_DATA = {
         "Modern responsive storefront with interactive menu filtering, cart drawer, custom drink modifiers, and smooth page transitions.",
       tech: ["HTML5", "Modern CSS", "Vanilla JS"],
       liveUrl: "https://example.com/ember-bean",
-      repoUrl: "https://github.com/yourusername/ember-bean",
+      repoUrl: "https://github.com/usamagurowa",
     },
   ],
 

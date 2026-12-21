@@ -60,6 +60,8 @@
     $("contact-email").textContent = p.email;
     $("footer-name").textContent = p.name;
     $("footer-year").textContent = new Date().getFullYear();
+    const heroGh = $("hero-github-btn");
+    if (heroGh && p.githubUrl) heroGh.href = p.githubUrl;
 
     const img = $("profile-picture");
     img.src = p.picture;
@@ -509,7 +511,7 @@
           language: "JavaScript",
           stargazers_count: 14,
           topics: ["portfolio", "github-oauth", "nodejs"],
-          html_url: "https://github.com",
+          html_url: "https://github.com/usamagurowa",
           homepage: "",
         },
         {
@@ -518,7 +520,7 @@
           language: "TypeScript",
           stargazers_count: 29,
           topics: ["react", "websockets", "fullstack"],
-          html_url: "https://github.com",
+          html_url: "https://github.com/usamagurowa",
           homepage: "",
         },
       ];
