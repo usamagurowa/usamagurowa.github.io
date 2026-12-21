@@ -145,6 +145,7 @@
       `
       )
       .join("");
+    if (window.refresh3DTilt) window.refresh3DTilt();
   }
 
   // ---------- 4. Render Projects & Category Filters ----------
@@ -224,6 +225,7 @@
         `
         )
         .join("");
+      if (window.refresh3DTilt) window.refresh3DTilt();
       return;
     }
 
@@ -263,6 +265,7 @@
       `
       )
       .join("");
+    if (window.refresh3DTilt) window.refresh3DTilt();
   }
 
   // ---------- 5. Render Social Handles ----------
@@ -609,4 +612,5 @@
   initUIControls();
   initGitHubAuth();
   initReveal();
+  if (window.refresh3DTilt) window.refresh3DTilt();
 })();
