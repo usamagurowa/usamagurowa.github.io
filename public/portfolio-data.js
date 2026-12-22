@@ -80,52 +80,52 @@ window.PORTFOLIO_DATA = {
     },
   ],
 
-  // 4. PROJECTS I HAVE BUILT SO FAR
+ // 4. PROJECTS I HAVE BUILT SO FAR
   // Add, edit, or remove objects in this array to showcase your own work.
   projects: [
     {
-      title: "PulseTask — Team Kanban Workspace",
+      title: "Chops and Ember",
       category: "Full-Stack",
       year: "2026",
       featured: true,
       description:
-        "A real-time task and sprint board with drag-and-drop columns, GitHub issue syncing, role permissions, and instant keyboard shortcuts.",
-      tech: ["React", "Node.js", "PostgreSQL", "WebSockets"],
-      liveUrl: "https://example.com/pulsetask",
-      repoUrl: "https://github.com/usamagurowa",
+        "A full-stack restaurant ordering web app featuring a customer storefront, an Express.js backend with JSON persistence, and a live incoming-orders admin dashboard.",
+      tech: ["Node.js", "Express", "JavaScript", "HTML/CSS"],
+      liveUrl: "https://chops-and-ember.onrender.com",
+      repoUrl: "https://github.com/usamagurowa/chops-and-ember",
     },
     {
-      title: "FinTrack — Personal Expense Dashboard",
+      title: "React Order Storefront",
       category: "Web Apps",
       year: "2026",
       featured: true,
       description:
-        "Clean budgeting and analytics web app with interactive charts, monthly savings goals, CSV export, and dark/light theme support.",
-      tech: ["JavaScript", "Chart.js", "CSS Grid", "LocalStorage"],
-      liveUrl: "https://example.com/fintrack",
-      repoUrl: "https://github.com/usamagurowa",
+        "A React and Vite storefront interface designed for browsing products, managing a shopping cart, and handling order workflows.",
+      tech: ["React", "Vite", "JavaScript", "CSS"],
+      liveUrl: "",
+      repoUrl: "https://github.com/usamagurowa/react-order-storefront",
     },
     {
-      title: "DevSnap — Code Snippet Organizer",
+      title: "School Management System",
       category: "Full-Stack",
-      year: "2025",
+      year: "2026",
       featured: false,
       description:
-        "Searchable personal library for saving, tagging, and sharing syntax-highlighted code snippets with GitHub OAuth sign-in.",
-      tech: ["HTML/CSS", "Node.js", "GitHub OAuth", "SQLite"],
-      liveUrl: "https://example.com/devsnap",
-      repoUrl: "https://github.com/usamagurowa",
+        "A full-stack student and school operations dashboard built with Python (Flask) and MySQL, using parameterized SQL queries and relational table joins.",
+      tech: ["Python", "Flask", "MySQL", "JavaScript"],
+      liveUrl: "",
+      repoUrl: "https://github.com/usamagurowa/school-management-system",
     },
     {
-      title: "Ember & Bean — Cafe Ordering Experience",
-      category: "UI / Design",
-      year: "2025",
+      title: "Task & Inventory Dashboard",
+      category: "Full-Stack",
+      year: "2026",
       featured: false,
       description:
-        "Modern responsive storefront with interactive menu filtering, cart drawer, custom drink modifiers, and smooth page transitions.",
-      tech: ["HTML5", "Modern CSS", "Vanilla JS"],
-      liveUrl: "https://example.com/ember-bean",
-      repoUrl: "https://github.com/usamagurowa",
+        "An interactive full-stack dashboard for tracking tasks and inventory items, powered by a Node.js and Express REST API.",
+      tech: ["Node.js", "Express", "JavaScript", "HTML/CSS"],
+      liveUrl: "",
+      repoUrl: "https://github.com/usamagurowa/task-inventory-dashboard",
     },
   ],
 
