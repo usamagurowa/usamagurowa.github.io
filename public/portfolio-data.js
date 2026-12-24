@@ -124,7 +124,7 @@ window.PORTFOLIO_DATA = {
       description:
         "An interactive full-stack dashboard for tracking tasks and inventory items, powered by a Node.js and Express REST API.",
       tech: ["Node.js", "Express", "JavaScript", "HTML/CSS"],
-      liveUrl: "",
+      liveUrl: "https://task-inventory-dashboard.onrender.com/",
       repoUrl: "https://github.com/usamagurowa/task-inventory-dashboard",
     },
   ],
