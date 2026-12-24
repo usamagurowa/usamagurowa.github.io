@@ -113,7 +113,7 @@ window.PORTFOLIO_DATA = {
       description:
         "A full-stack student and school operations dashboard built with Python (Flask) and MySQL, using parameterized SQL queries and relational table joins.",
       tech: ["Python", "Flask", "MySQL", "JavaScript"],
-      liveUrl: "",
+      liveUrl: "https://school-management-system-nn1p.onrender.com/",
       repoUrl: "https://github.com/usamagurowa/school-management-system",
     },
     {
