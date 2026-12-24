@@ -102,7 +102,7 @@ window.PORTFOLIO_DATA = {
       description:
         "A React and Vite storefront interface designed for browsing products, managing a shopping cart, and handling order workflows.",
       tech: ["React", "Vite", "JavaScript", "CSS"],
-      liveUrl: "",
+      liveUrl: "https://react-order-storefront.vercel.app/",
       repoUrl: "https://github.com/usamagurowa/react-order-storefront",
     },
     {
